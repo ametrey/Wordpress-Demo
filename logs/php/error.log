@@ -216,3 +216,4 @@ Stack trace:
 #7 {main}
   thrown in C:\Users\005740613\Local Sites\wportfolio\app\public\wp-includes\class-wp-hook.php on line 310
 [18-Aug-2023 23:07:53 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in C:\Users\005740613\Local Sites\wportfolio\app\public\wp-content\themes\myportfolio\page.php on line 23
+[24-Aug-2023 15:57:13 UTC] PHP Warning:  Undefined array key 0 in C:\Users\005740613\Local Sites\wportfolio\app\public\wp-content\themes\myportfolio\page.php on line 51
